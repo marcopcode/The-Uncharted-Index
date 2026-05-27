@@ -2,4 +2,4 @@
 
 **"Where charts ends, legends begin"**
 
-open directories - coming soon
+learning resources in form of open directories - coming soon
